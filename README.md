@@ -24,10 +24,14 @@ My site has a near real-time presence feed — it shows what I'm actually doing 
 
 ## 🚀 Projects
 
+- **[runlet](https://github.com/harshtomar6/runlet)**: a headless, n8n-style workflow automation engine on Upstash Workflow. Workflows are plain JSON graphs, and any frontend can build, run and watch them through the REST API. `TypeScript`
 - **[sherlock-ops](https://github.com/harshtomar6/sherlock-ops)** — open-source AI ops bot with a Slack interface and PM2-based process tooling. Multi-interface, tool-use driven architecture.
 - **[Chat-Bridge](https://github.com/harshtomar6/Chat-Bridge)** — embeddable live-chat widget managed entirely from Slack. `TypeScript`
 - **[InterviewLens](https://github.com/harshtomar6/InterviewLens)** — record a video-call interview (audio only), transcribe it, and get role-aware AI feedback — for interviewers and candidates alike. `TypeScript`
 - **[prism](https://github.com/harshtomar6/prism)** 🔺 — tiny macOS menu bar app listing open GitHub PRs you created or committed to. Built with SwiftUI `MenuBarExtra` + the `gh` CLI. `Swift`
+- **[orbit](https://github.com/harshtomar6/orbit)**: an AI-native database client for PostgreSQL, MySQL and MongoDB. You can browse tables from the keyboard, ask questions in plain English, check the query it writes, and save the answer as a dashboard. `TypeScript`
+- **[quietspeech](https://github.com/harshtomar6/quietspeech)**: hold Fn, speak, and the cleaned-up text lands wherever your cursor is, in any Mac app. Transcription runs on-device by default, with no account and no telemetry. [quietspeech.app](https://quietspeech.app) `Swift`
+- **[roughpad](https://github.com/harshtomar6/roughpad)**: an Excalidraw-style sketchboard that snaps wobbly strokes into clean hand-drawn shapes. Recognition runs in the browser, so your strokes never leave the machine. [Try it live](https://draw.harshtomar.com) `TypeScript`
 
 ## 🛠️ Tech
 
